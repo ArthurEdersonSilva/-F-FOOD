@@ -116,13 +116,10 @@ Projeto_F-Food/
   </tr>
   
   <tr>
-    <td align="center" valign="top" width="25%">
-      <img src="screenshots/Menu_Usuario3.jpeg" width="100%" alt="Menu Usuário 3" />
+    <td align="center" valign="top" colspan="4">
+      <img src="screenshots/Menu_Usuario3.jpeg" width="23%" alt="Menu Usuário 3" />
       <br/><sub><b>Menu Usuário 3</b></sub>
     </td>
-    <td width="25%"></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
   </tr>
   
   <tr>
@@ -145,13 +142,10 @@ Projeto_F-Food/
   </tr>
   
   <tr>
-    <td align="center" valign="top" width="25%">
-      <img src="screenshots/Menu_Cozinha.jpeg" width="100%" alt="Menu Cozinha" />
+    <td align="center" valign="top" colspan="4">
+      <img src="screenshots/Menu_Cozinha.jpeg" width="23%" alt="Menu Cozinha" />
       <br/><sub><b>Menu Cozinha</b></sub>
     </td>
-    <td width="25%"></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
   </tr>
   
   <tr>
