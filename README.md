@@ -1,5 +1,4 @@
 # CP1_Engenharia_de_Software  
-# 🍔 F-FOOD
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -14,7 +13,8 @@
 </div>
 ---
 
-## 📌 Descrição do Problema
+# 🍔 F-FOOD
+
 Os pedidos na cantina são realizados de forma manual, tornando o processo sujeito a erros, atrasos e filas longas. Isso impacta diretamente os alunos, que possuem pouco tempo de intervalo, gerando frustração e perda de tempo. Além disso, os funcionários enfrentam dificuldades para organizar e processar os pedidos de forma eficiente.
 
 ---
