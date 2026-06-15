@@ -95,84 +95,95 @@ Projeto_F-Food/
 ---
 ## 📷 Demonstração do Sistema (Screenshots)
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/Tela_Login.jpeg" width="65%" alt="Tela Login" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Tela_Login.jpeg" width="100%" alt="Tela Login" />
       <br/><sub><b>Tela Login</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Usuario.jpeg" width="65%" alt="Menu Usuário" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Usuario.jpeg" width="100%" alt="Menu Usuário" />
       <br/><sub><b>Menu Usuário</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Usuario1.jpeg" width="65%" alt="Menu Usuário 1" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Usuario1.jpeg" width="100%" alt="Menu Usuário 1" />
       <br/><sub><b>Menu Usuário 1</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Usuario2.jpeg" width="65%" alt="Menu Usuário 2" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Usuario2.jpeg" width="100%" alt="Menu Usuário 2" />
       <br/><sub><b>Menu Usuário 2</b></sub>
     </td>
   </tr>
+  
   <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Usuario3.jpeg" width="65%" alt="Menu Usuário 3" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Usuario3.jpeg" width="100%" alt="Menu Usuário 3" />
       <br/><sub><b>Menu Usuário 3</b></sub>
     </td>
+    <td width="25%"></td>
+    <td width="25%"></td>
+    <td width="25%"></td>
   </tr>
+  
   <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Gerente.jpeg" width="65%" alt="Menu Gerente" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Gerente.jpeg" width="100%" alt="Menu Gerente" />
       <br/><sub><b>Menu Gerente</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Gerente1.jpeg" width="65%" alt="Menu Gerente 1" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Gerente1.jpeg" width="100%" alt="Menu Gerente 1" />
       <br/><sub><b>Menu Gerente 1</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Gerente2.jpeg" width="65%" alt="Menu Gerente 2" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Gerente2.jpeg" width="100%" alt="Menu Gerente 2" />
       <br/><sub><b>Menu Gerente 2</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Gerente3.jpeg" width="65%" alt="Menu Gerente 3" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Gerente3.jpeg" width="100%" alt="Menu Gerente 3" />
       <br/><sub><b>Menu Gerente 3</b></sub>
     </td>
   </tr>
+  
   <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Cozinha.jpeg" width="65%" alt="Menu Cozinha" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Cozinha.jpeg" width="100%" alt="Menu Cozinha" />
       <br/><sub><b>Menu Cozinha</b></sub>
     </td>
+    <td width="25%"></td>
+    <td width="25%"></td>
+    <td width="25%"></td>
   </tr>
+  
   <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/Tela_Login.jpeg" width="65%" alt="Tela Login" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Tela_Login.jpeg" width="100%" alt="Tela Login" />
       <br/><sub><b>Tela Login</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Menu_Cozinha1.jpeg" width="65%" alt="Menu Cozinha 1" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Menu_Cozinha1.jpeg" width="100%" alt="Menu Cozinha 1" />
       <br/><sub><b>Menu Cozinha 1</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/Cadastro_Novos_Usuarios.jpeg" width="65%" alt="Cadastro" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/Cadastro_Novos_Usuarios.jpeg" width="100%" alt="Cadastro" />
       <br/><sub><b>Cadastro</b></sub>
     </td>
-    <td align="center" valign="top">
-      <img src="screenshots/DB_Cardapio.jpeg" width="700%" alt="DB Cardápio" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/DB_Cardapio.jpeg" width="100%" alt="DB Cardápio" />
       <br/><sub><b>DB Cardápio</b></sub>
     </td>
   </tr>
+  
   <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/DB_Usuarios.jpeg" width="700%" alt="DB Usuários" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/DB_Usuarios.jpeg" width="100%" alt="DB Usuários" />
       <br/><sub><b>DB Usuários</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <img src="screenshots/DB_Vendas.jpeg" width="700%" alt="DB Vendas" />
+    <td align="center" valign="top" width="25%">
+      <img src="screenshots/DB_Vendas.jpeg" width="100%" alt="DB Vendas" />
       <br/><sub><b>DB Vendas</b></sub>
     </td>
+    <td width="25%"></td>
+    <td width="25%"></td>
   </tr>
 </table>
 ---
