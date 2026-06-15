@@ -1,8 +1,7 @@
 # CP1_Engenharia_de_Software  
-
-## 🛠️ Tecnologias Utilizadas
-
 <div align="center">
+  
+**Tecnologias Utilizadas:**
 
 ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![CustomTkinter](https://img.shields.io/badge/CustomTkinter-%232d3238.svg?style=for-the-badge&logo=visual-studio-code&logoColor=61dafb)
@@ -11,7 +10,7 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
----
+
 
 # 🍔 F-FOOD
 
